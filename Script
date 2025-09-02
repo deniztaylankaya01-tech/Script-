@@ -1,0 +1,41 @@
+-- GUI İskeleti (Main Sekmesi + Speed + Jump Boost yerleri hazır)
+local player = game.Players.LocalPlayer
+local gui = Instance.new("ScreenGui", player:WaitForChild("PlayerGui"))
+
+-- Ana Frame
+local frame = Instance.new("Frame", gui)
+frame.Size = UDim2.new(0, 250, 0, 200)
+frame.Position = UDim2.new(0.35, 0, 0.35, 0)
+frame.BackgroundColor3 = Color3.fromRGB(45, 45, 45)
+
+-- Title
+local title = Instance.new("TextLabel", frame)
+title.Size = UDim2.new(1, 0, 0, 30)
+title.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+title.Text = "Main"
+title.TextColor3 = Color3.fromRGB(255, 255, 255)
+
+-- Speed Button
+local speedButton = Instance.new("TextButton", frame)
+speedButton.Size = UDim2.new(0.9, 0, 0, 40)
+speedButton.Position = UDim2.new(0.05, 0, 0.25, 0)
+speedButton.Text = "Speed Boost"
+speedButton.BackgroundColor3 = Color3.fromRGB(0, 120, 255)
+speedButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+
+-- Jump Button
+local jumpButton = Instance.new("TextButton", frame)
+jumpButton.Size = UDim2.new(0.9, 0, 0, 40)
+jumpButton.Position = UDim2.new(0.05, 0, 0.55, 0)
+jumpButton.Text = "Jump Boost"
+jumpButton.BackgroundColor3 = Color3.fromRGB(0, 200, 100)
+jumpButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+
+-- Butonlara tıklandığında test amaçlı konsola mesaj yazacak
+speedButton.MouseButton1Click:Connect(function()
+    print("Speed Boost aktif edildi (örnek)")
+end)
+
+jumpButton.MouseButton1Click:Connect(function()
+    print("Jump Boost aktif edildi (örnek)")
+end)
